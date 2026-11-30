@@ -814,6 +814,15 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (30 Nov 2026, weekday scout PM)
+
+Window 30 Nov 09:25 → 18:20 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Inkling-2-Mini Pi adapter ([model card](https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted), 30 Nov 2026; pointers [@ClementDelangue](https://x.com/ClementDelangue/status/2127438618348146891), [@yb2698](https://x.com/yb2698/status/2127428970312516033)). Author-reported. NOTES P3, under the OpenCode adapter entry.
+- CompactionBench / APEC ([Microsoft Research preprint PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf), Oct 2026, late catch). Research; Copilot trace is company-measured. NOTES P6.
+- Skipped: Anthropic "six cost tips" CN relay (@XiyangSunA; the claude.com article is already in NOTES P8 and SOURCES). Antigravity headless `agy -p` + SKILL.md "56% fewer tokens" (@ycnewsdigest; relays issue #1890, already NOTES Meter, change reverted). Antigravity Orchestrator cache rewrites (CN @KOF97AI, linux.do thread; already NOTES P5). Gemini 4 Carbon price rise 1 Dec (already SOURCES, Carbon GA). Mobioos "up to 90% fewer tokens" (vendor event promo, no method). patentref-mcp 0.6.0 "34% fewer tokens" (0-follower vendor account, tool-definition size only). @ImBenHultin "up to 87.4%" (small account, no method). Codex `codex_apps` "tens of K tokens" (CN @icemoyuguai; 25-follower account, no issue or docs). Codex "one exec script + /compact saves 20–30%" (CN @yszshuaibi; no method). Hy4 Flash explore subagent (CN @I_am_oil_oil; anecdote, no figures). leanrea, Qwen4-Max, Caveman relays (same skips as before). AlikeLabs launch (no figures in a primary). No Claude Code release after 2.1.332; no Codex, OpenCode or Cursor release in window.
+- No new cheat-sheet rows.
+
 ## Web/X primary (30 Nov 2026, weekday scout AM)
 
 Window ~27 Nov 18:20 → 30 Nov 09:25 Europe/London. Ran after the weekly refresh (same window); adds only what it did not. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
