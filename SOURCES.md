@@ -814,6 +814,15 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (30 Nov 2026, weekday scout AM)
+
+Window ~27 Nov 18:20 → 30 Nov 09:25 Europe/London. Ran after the weekly refresh (same window); adds only what it did not. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Antigravity Orchestrator handoff cache drop ([forum report](https://discuss.ai.google.dev/t/200387), 14 Nov 2026, late catch; CN pointer [@heydengai](https://x.com/heydengai/status/2126878779067015218)). This is the primary that the weekly refresh did not find for the CN relays. User-measured; Google workaround. NOTES P5.
+- past.dev memory plugin ([blog](https://past.dev/blog/claude-code-vs-codex-vs-devin-memory), 27 Nov 2026; pointer [@pastdotdev](https://x.com/pastdotdev/status/2126404060354113649)). Vendor-measured on DolphinBench. NOTES P4.
+- Skipped: Anthropic "Building always-on agents" guide ([claude.com](https://claude.com/resources/articles/building-always-on-agents); hype relay @hayatomaruu). Token advice is only "keep overhead lean, use prompt caching" (already P4/P5); the Opus 5.5 "78% less per solved task" figure is model pricing, not a practice. Claude Code /update-config "93k → 13k tokens" (@Grirku; quotes an older post, not in 2.1.327–2.1.332 changelog). ecotokens 153M tokens saved (CN @Nicoleejz74; developer self-report). Claude Lean Slim template (CN @TiagerBao; turns off session titles and prompt suggestions; no figures). Revolut GLM (still held). Spotify shunt relays (already in).
+- No new cheat-sheet rows.
+
 ## Web/X primary (30 Nov 2026, weekly refresh)
 
 Window ~27 Nov 18:00 → 30 Nov 09:00 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
