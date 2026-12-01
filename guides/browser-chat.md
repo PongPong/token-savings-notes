@@ -26,6 +26,7 @@ Use the [MAP](./MAP.md). Browser column only. One-liners:
 | Bill spiked after a huge paste | Stop dumping files; quote spans | P7, P8 |
 | Side research flooded the main chat | Second chat → paste summary only | P10 |
 | Several bots share one chat | One main bot routes work; skip group rooms | P10 |
+| A bot routine checks apps on a timer | Use an event trigger | P10 |
 
 ## What this guide does **not** cover
 
