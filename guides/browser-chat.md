@@ -25,6 +25,7 @@ Use the [MAP](./MAP.md). Browser column only. One-liners:
 | You keep pasting the same rules | Move rules to Project instructions (short) | P4, P5 |
 | Bill spiked after a huge paste | Stop dumping files; quote spans | P7, P8 |
 | Side research flooded the main chat | Second chat → paste summary only | P10 |
+| Several bots share one chat | One main bot routes work; skip group rooms | P10 |
 
 ## What this guide does **not** cover
 
@@ -34,4 +35,4 @@ CLI agents, MCP, `/compact`, formatters, DCP, Agent Teams — see [cli-agents.md
 
 New facts go into **NOTES / SOURCES once**. Update this file only if a **browser lever** changes (e.g. a product gains Projects / model router). Never copy a new % into this guide.
 
-Last edit: 2026-09-28.
+Last edit: 2026-12-01.
