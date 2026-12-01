@@ -814,6 +814,17 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (1 Dec 2026, weekday scout PM)
+
+Window 1 Dec 09:20 → 18:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Letta cache hit drop on Gemini 4 Neon ([Sarah Wooders](https://x.com/sarahwooders/status/2127507987413827819), 30 Nov 2026; pointer [@rryssf](https://x.com/rryssf/status/2127822108327911761)). Automatic-only caching; hit rate 96% → 82.3%; cost +25% vs Opus 5.5. **Company-measured, one workload.** NOTES P5.
+- Vespa agent-ready schemas ([blog](https://blog.vespa.ai/introducing-agent-ready-schemas/), 16 Nov 2026, late catch; [The New Stack](https://thenewstack.io/agent-ready-schemas-cost-strategy/), 30 Nov 2026; pointer [@vespaengine](https://x.com/vespaengine/status/2127777475992125503)). Schema skill at `/skills/v1/`; 40% fewer tokens and a quarter of the queries (20 templates); 68% lower token cost on STaRK-Amazon. **Vendor-measured.** NOTES P4; MAP P4.
+- Supermemory notebook relays ([The Inheritance Problem](https://supermemory.ai/research/inheritance-problem/); pointer [@supermemory](https://x.com/supermemory/status/2127798883749400670); CN pointer [@meow2149](https://x.com/meow2149/status/2127816681125024210)). Six short sessions with a 1,500-word notebook: 2.3M vs 4.0M tokens for one long session; 56 vs 54 of 80. **Vendor research, small runs.** NOTES P6; MAP P6.
+- Grok Bot event triggers ([post](https://x.com/bot/status/2127825509849743636), 1 Dec 2026; [docs](https://docs.x.ai/grok-bot/skills-routines-and-automations)). Routines start on events instead of scheduled checks. **Vendor, no %.** NOTES P10; MAP P10; browser-chat pointer.
+- Skipped: Grok Bot "94% fewer tokens, 285 checks → 12 runs" (@Galo2027; relay, no primary found). Agent trace evaluation "~80% lower token cost" (@wjayesh; self-reported X article, method not checked). Gemini API docs rebuilt for agents (@TekonBurns relay; docs design, no token figure). Fable 5.2 "2x Opus 5.5 on a real ticket" (@stas_sorokin_; one ticket). Codex November recap "40% limits swing" (@CodexUpdate; aggregator). CN free-tier key pooling router (@xiao92666; quota pooling, not a saving practice). NVIDIA NOOA self-managed context and Harness Hub adapters (already in NOTES).
+- No new cheat-sheet rows.
+
 ## Web/X primary (1 Dec 2026, weekday scout AM)
 
 Window 30 Nov 18:20 → 1 Dec 09:20 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
