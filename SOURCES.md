@@ -814,6 +814,15 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (2 Dec 2026, weekday scout AM)
+
+Window 1 Dec 18:25 → 2 Dec 09:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages; the Antigravity video was checked for exact wording.
+
+- Claude Code 2.1.334 ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), 1 Dec 2026; [@lydiahallie](https://x.com/lydiahallie/status/2127937350835806672), 2 Dec 2026; pointers [@AIQuanting](https://x.com/AIQuanting/status/2127995598033080683), [@bhaskarmelkani](https://x.com/bhaskarmelkani/status/2127971956020375921)). Auto-compact default near 400K on most 1M models; `/autocompact 1m` opts out. Fixes: >4,096 skills lost cache on resume; Code Mode early compaction; dynamic-boundary cache breakpoint. **Vendor, no %.** NOTES P6 + Meter; MAP P6; cli-agents pointer.
+- Google Antigravity Mission Report Episode 10 ([post + video](https://x.com/antigravity/status/2127893291878293581), 1 Dec 2026; pointer [@carelessdept](https://x.com/carelessdept/status/2127931504437457367)). Compaction threshold 256K → 512K for Gemini 4 models (~1:18). `/swarm` "consume[s] quota much faster than a standard chat" (~2:50). **Vendor, no %.** NOTES P6 (contrast) + P10; MAP P10.
+- Skipped: Requesty 23.1% vs 9.3% expired-cache rebuild relays (@oragnes, @braincramps; already NOTES P5). Antigravity three-level tool-call review sends full context with no cache (CN @9hills; one user's analysis, no primary; held). Gemini 4 role-split guide "50% fewer tokens in a day" (CN @egao_dene relay of @0xmovez; anonymous claim; role split already NOTES P3). "Sonnet + Haiku + Opus advisor" goldmine (@xsmryze; hype relay; advisor already NOTES P3). Headroom "95% fewer tokens" (@josesilesdata; promo, same skip as before). NanoVec MCP "98.7% fewer tokens" (@warifupass; 6-follower promo). Antigravity Orchestrator 24% less quota (already NOTES P3). Antigravity CLI "70% less streamed output" (terminal output, not model tokens). Codex 0.173.0 (no clear token lever).
+- No new cheat-sheet rows.
+
 ## Web/X primary (1 Dec 2026, weekday scout PM)
 
 Window 1 Dec 09:20 → 18:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
