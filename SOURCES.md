@@ -814,6 +814,14 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (3 Dec 2026, weekday scout AM)
+
+Window 2 Dec 18:25 → 3 Dec 09:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Wording checked against the changelog.
+
+- Claude Code 2.1.335 ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), 3 Dec 2026; pointer [@ClaudeCodeLog](https://x.com/ClaudeCodeLog/status/2128285587295600651)). "Autocompact is thrashing" error names CLAUDE.md when it is the largest context item. Short-note subagent summaries now also on Bedrock (Mantle) and Claude Platform on AWS ("far fewer tokens"). VS Code cache clock shows only after likely expiry or compaction. `/claude-api harness-audit`. **Vendor, no %.** NOTES Meter; pointer in cli-agents.md.
+- Skipped: Freehand relays (CN @gaojingyu, @xulijian1994, @0xfoxai; @AlphaByPablo startup-context list; already NOTES P7). Claude Code 400K auto-compact relays (@ddlabs_io, @thexeyan; already P6). Rust Blender rewrite "up to 15.5× fewer tokens" (@aigclink, @sea_two_go; promo relays, tool-specific, not checked). SubQ Savant 4M context "20× cheaper than Sonnet" and Amazon Ergo $1/M (model pricing, not a practice). TokenOp skill and a token proxy "60–90% fewer tokens" (CN promo relays, no method). @damkina7 "Token-Efficient Agents" article (hype account; claims an Anthropic paper but gives no Anthropic source). Codex 0.175 alphas (no clear token change). @9hills Antigravity uncached-review claim still held.
+- No new cheat-sheet rows.
+
 ## Web/X primary (2 Dec 2026, weekday scout PM)
 
 Window 2 Dec 09:25 → 18:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the arXiv HTML and the full X post.
