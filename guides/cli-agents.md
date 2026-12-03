@@ -14,6 +14,7 @@ Follow NOTES **Do this week** exactly (MCP off, clear/compact, meter, dense+form
 - Claude Code on Bedrock/Vertex/Foundry/gateway: 1M is default — opt out via `CLAUDE_CODE_DISABLE_1M_CONTEXT=1` or `/autocompact 200k` (per model). See [MAP](./MAP.md) P6.
 - Claude Code 2.1.334+: auto-compact now runs near 400K on most 1M models. Keep it for long sessions on a plan; `/autocompact 1m` restores the full window. See [MAP](./MAP.md) P6.
 - Claude Code 2.1.335+: if you see "Autocompact is thrashing" and it names CLAUDE.md, trim that file first. See [MAP](./MAP.md) P4 and P6.
+- Own agent loop or API harness: keep the date out of the system prompt, cap tool output once, and append rule or tool changes (Gemini `system_input`). See NOTES P5.
 - API billing on Haiku: `/model haiku` then `/autocompact 100k` (per model, including Haiku subagents). See [MAP](./MAP.md) P3 and P6.
 - Claude Code idle compaction (2.1.299+): long idle sessions auto-compact. Turn it off in `/config` when full detail matters. If you are about to hit a usage limit, `/compact` first — idle compaction does not run during a lockout. See [MAP](./MAP.md) P6.
 - Claude Code meter: check `/usage` warnings; OTel users split cache writes by 5m / 1h; 2.1.319+ gateway users without a spend limit also get spend for today/week/month. See NOTES Meter.
