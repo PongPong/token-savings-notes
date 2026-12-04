@@ -576,6 +576,33 @@ Locate first, read second. Extract with jq/yq instead of loading whole documents
 ```
 - **When:** Starter lean AGENTS.md (~20 lines) for multi-harness installs.
 
+- **Label:** verbatim
+- **Source:** Lauren Tan ([@poteto](https://x.com/poteto/status/2128595523787431957)), 3 Dec 2026. Context post: unstructured text in a repo can hurt the model; run evals ([@poteto](https://x.com/poteto/status/2128593148456898836)).
+- **Prompt:**
+```text
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+```
+- **When:** Shrinking always-on AGENTS.md, rules and skills. Each kept line must win a blind test. The author gives no token %.
+
 - **Label:** house
 - **Source:** NOTES.md Practical P.3 (formatter handshake only)
 - **Prompt:**
@@ -594,7 +621,7 @@ Config of record: <path to .prettierrc | rustfmt.toml | …>. Align any style cl
 - flaviocopes Concise article: WebFetch timeout; Concise rules covered via wmedia + explainx instead.
 - Category 1: no strong public fenced “dense edit then prettier once” prompt found on the fetched blogs — **house** fills that gap.
 
-**Count:** 27 prompts (1: 3 · 2: 5 · 3: 5 · 4: 4 · 5: 3 · 6: 5 · 7: 5). The Astra/Sol block below is three skeletons. It is not three more full fences, and it is not the article text.
+**Count:** 28 prompts (1: 3 · 2: 5 · 3: 5 · 4: 4 · 5: 3 · 6: 5 · 7: 6). The Astra/Sol block below is three skeletons. It is not three more full fences, and it is not the article text.
 
 ### Astra/Sol orchestration templates (skeleton)
 

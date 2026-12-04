@@ -814,6 +814,16 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (4 Dec 2026, weekday scout PM)
+
+Window 4 Dec 09:21 → 18:21 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary posts.
+
+- Copilot Fusion in the Coding Agent Index v2.1 ([Artificial Analysis](https://x.com/ArtificialAnlys/status/2128897427465707825), [tokens](https://x.com/ArtificialAnlys/status/2128897432746684590), 4 Dec 2026; pointer [@naumowf](https://x.com/naumowf/status/2128910601741066396)). $4.13 vs $12.61 (Claude Code, Opus 5.5 max) and $8.75 (Devin Fusion) per task; 7.7M vs 15.9M and 12.4M tokens; score 60, 2 points above both. **Third-party measured.** Update to NOTES P3 router entry.
+- Requesty request-size and hit-rate trend ([@RequestyAI](https://x.com/RequestyAI/status/2128905859497439520), 4 Dec 2026). Median input 42K → 88K tokens (March → late Nov); hit rate 71% → 94%; uncached ~12K → ~5.5K per request. Post text; chart not checked. **Vendor-measured** gateway data. NOTES P5.
+- Prune agent-facing prose into code, lints and tests; keep only text that wins a blinded ablation ([@poteto](https://x.com/poteto/status/2128595523787431957), Lauren Tan, 3 Dec 2026). EXAMPLE-PROMPTS section 7. No token %.
+- Skipped: CN "input tokens −41%, output −39%" with that prompt in Antigravity ([@LawrenceW_Zen](https://x.com/LawrenceW_Zen/status/2128916926936256717); one user's screenshot, no method). leanrea 60% fewer tokens (@sketch942001; same promo skip as before). Noland Context Capsules (@ArgileNoland; vendor in-house test on one pack). Cloudflare Executor Code Mode talk (@CloudflareDev; Code Mode already in NOTES). OpenUI Lang CN relay (already in NOTES). AA Qwen3.8 OpenCode turn count (model comparison). DeepSeek in Claude Code cache drop (CN @poullzwm; relay, no data). Codex 0.176.0 alphas (pre-release). No Claude Code release after 2.1.336.
+- No new cheat-sheet rows.
+
 ## Web/X primary (4 Dec 2026, weekday scout AM)
 
 Window 3 Dec 18:21 → 4 Dec 09:21 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
