@@ -814,6 +814,15 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (7 Dec 2026, weekday scout PM)
+
+Window 7 Dec 09:18 → 18:20 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Gemini 4 durable implicit cache and request order ([release notes](https://aistudio.google.com/docs/changelog), 4 Dec 2026; [caching docs](https://aistudio.google.com/docs/caching); pointer [@Smlay_ero](https://x.com/Smlay_ero/status/2129934091269415414), 7 Dec 2026). SSD up to 12 h, no storage fee, best effort. **Vendor, no %.** NOTES P5.
+- Claude-drafted feedback ([tools reference](https://code.claude.com/docs/en/tools-reference#sendfeedback-tool-behavior); pointer [@Aiiii2050](https://x.com/Aiiii2050/status/2129977219607110045), 7 Dec 2026). Model-written drafts; `feedbackDrafts` off or `CLAUDE_CODE_SEND_FEEDBACK=0`. **Vendor, no %.** NOTES Claude Code levers.
+- Skipped: Freehand relays (@fomoebka, @stas_sorokin_, @adiss_may, CN @HeLi8866; already NOTES P7). Session JSONL hand-off tip ([@marouane53](https://x.com/marouane53/status/2130004108660859285); same idea as Mainplane transcript recall, already NOTES). CN "do not switch model mid-chat, /compact first" in Antigravity (@poullzwm; already EXAMPLE-PROMPTS). Gortex "up to 94% fewer tokens" (@LAUXmeetup; skipped before). AIAX "84% less tokens" (@convictionprtcl; promo, no method). context-mode "99%" CN relay (@sharwowwow; already NOTES). Antigravity Context Radar v1.1.0 and Antigravity 2.38 quota bar (meters, no saving figure). freeCodeCamp Claude Code OpenTelemetry guide (meter how-to, no new lever). Claude Code 2.1.337 (no token lever).
+- No new cheat-sheet rows.
+
 ## Web/X primary (7 Dec 2026, weekday scout AM)
 
 Window 4 Dec 18:21 → 7 Dec 09:18 Europe/London (same window as the weekly refresh; only new items here). X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
