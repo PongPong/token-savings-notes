@@ -21,6 +21,7 @@ Follow NOTES **Do this week** exactly (MCP off, clear/compact, meter, dense+form
 - Claude Code meter: check `/usage` warnings; OTel users split cache writes by 5m / 1h; 2.1.319+ gateway users without a spend limit also get spend for today/week/month. See NOTES Meter.
 - Claude Code fork mode is on by default (terminal, `-p`, SDK, desktop, VS Code). Forks reuse the parent cache. See [MAP](./MAP.md) P10.
 - Noisy build / test output: one global `PreToolUse` hook filters it in every project (Cursor, Claude Code, Codex). See [MAP](./MAP.md) P8.
+- Cline 4.1.x on Anthropic: check that cache reads grow during tool loops; the breakpoint can stay on the first prompt. See NOTES P5.
 
 ## How to use the map
 
@@ -38,4 +39,4 @@ CLI column of [MAP.md](./MAP.md) = the action. NOTES = the why and the attribute
 
 Add scout deltas to **SOURCES** and pattern/cheat-sheet changes to **NOTES** once. Touch this guide only for new **CLI levers** (new slash command, mode name). Ban twin copies of quotes/%.
 
-Last edit: 2026-12-02.
+Last edit: 2026-12-07.
