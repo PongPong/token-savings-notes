@@ -814,6 +814,15 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (8 Dec 2026, weekday scout AM)
+
+Window 7 Dec 18:20 → 8 Dec 09:15 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- CORVUS ([paper](https://cdn.amazon.science/7c/96/c093455a42a7a57e54404cf2401f/corvus-context-optimization-and-reduction-via-underlying-synchronization-for-llm-coding-agents.pdf), arXiv 2607.22711, AWS AI Labs and Purdue, Jul 2026, late catch; pointer [@FlolightC](https://x.com/FlolightC/status/2130228892296225152), 8 Dec 2026). Synced file list replaces append-only file reads; 9–50% fewer input tokens per task, similar pass rates. **Research.** NOTES P7.
+- Hono Agent DX ([site](https://agent-dx.hono.dev); pointer [@honojs](https://x.com/honojs/status/2130138911154585855), 8 Dec 2026). Raw handler vs Hono, claude-haiku-4-5, 10 runs, two tasks; median tokens 103k → 87k and 134k → 93k. **Vendor.** NOTES P8.
+- Skipped: subzero bash-only subagent "83% fewer input tokens" (CN [@half_of_snow](https://x.com/half_of_snow/status/2130229778300997868); [repo](https://github.com/qybaihe/subzero); author runs only; idea already in NOTES P1). @stas_sorokin_ "one Bash tool, 5–6× fewer input tokens" (same idea as P1). Antigravity 2.39.0 "cache freeze lock" for the system prefix (CN @huang18825; found in app code, no release note; hold). Antigravity context-window meter (@elvismei627; meter, no savings figure). Copilot Fusion GA posts (house rule: no Copilot; Fusion figures already in NOTES P3).
+- No new cheat-sheet rows.
+
 ## Web/X primary (7 Dec 2026, weekday scout PM)
 
 Window 7 Dec 09:18 → 18:20 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
