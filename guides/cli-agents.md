@@ -23,6 +23,8 @@ Follow NOTES **Do this week** exactly (MCP off, clear/compact, meter, dense+form
 - Noisy build / test output: one global `PreToolUse` hook filters it in every project (Cursor, Claude Code, Codex). See [MAP](./MAP.md) P8.
 - Cline 4.1.x on Anthropic: check that cache reads grow during tool loops; the breakpoint can stay on the first prompt. See NOTES P5.
 - Claude Code: run `/doctor prompt-audit` to find outdated rules in CLAUDE.md and skills (Anthropic, 8 Dec 2026). See NOTES P4.
+- Own agent harness: after any rule, tool or effort change, check that the first call of each turn still reads almost all of the last prompt from cache. See NOTES P5.
+- Own CLI or MCP tool: read your agents' transcripts for repeat pipes, then add limit flags and a "showing N of M" line. See NOTES P8.
 
 ## How to use the map
 
@@ -40,4 +42,4 @@ CLI column of [MAP.md](./MAP.md) = the action. NOTES = the why and the attribute
 
 Add scout deltas to **SOURCES** and pattern/cheat-sheet changes to **NOTES** once. Touch this guide only for new **CLI levers** (new slash command, mode name). Ban twin copies of quotes/%.
 
-Last edit: 2026-12-07.
+Last edit: 2026-12-09.
