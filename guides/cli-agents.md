@@ -22,6 +22,7 @@ Follow NOTES **Do this week** exactly (MCP off, clear/compact, meter, dense+form
 - Claude Code fork mode is on by default (terminal, `-p`, SDK, desktop, VS Code). Forks reuse the parent cache. See [MAP](./MAP.md) P10.
 - Noisy build / test output: one global `PreToolUse` hook filters it in every project (Cursor, Claude Code, Codex). See [MAP](./MAP.md) P8.
 - Cline 4.1.x on Anthropic: check that cache reads grow during tool loops; the breakpoint can stay on the first prompt. See NOTES P5.
+- Claude Code: run `/doctor prompt-audit` to find outdated rules in CLAUDE.md and skills (Anthropic, 8 Dec 2026). See NOTES P4.
 
 ## How to use the map
 
