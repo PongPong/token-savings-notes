@@ -814,6 +814,16 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (15 Dec 2026, weekday scout PM)
+
+Window 15 Dec 09:15 → 18:20 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Observability MCP Open Benchmark ([SigNoz blog](https://signoz.io/blog/best-observability-mcp-server/), 8 Dec 2026, late catch; [GitHub](https://github.com/SigNoz/observability-mcp-bench); pointer [@pranay01](https://x.com/pranay01/status/2132854341237170391)). 65 questions × 3 runs × 2 models, six MCP servers. Sonnet 5.5: SigNoz 69k vs Datadog 132k tokens per question ("48% fewer"); Haiku 5.5: 147k vs 313k. Counts include cache reads and writes; Sentry hosted count excludes its own search model. **Vendor-measured** (benchmark author's own server won). NOTES P1.
+- Gemini 4 Argon reroute ([Gemini deprecations](https://aistudio.google.com/docs/deprecations), Google; [Carbon migration notes](https://aistudio.google.com/docs/whats-new-gemini-4-carbon); CN pointer [@qtdevlop](https://x.com/qtdevlop/status/2132853940119130175)). From 15 Dec 2026 `gemini-4-argon` calls route to `gemini-4-carbon` at Carbon rates; Carbon spends more thinking tokens per turn. **Vendor, no %.** The pointer's "price doubled" is not checked. NOTES P3.
+- Skipped: Context Bookmarking (arXiv 2612.12493; still held from 9 Dec). Claude Code MCP events beta (Anthropic changelog, 15 Dec; no token claim). Hermes Agent 1.0 cache relays (@JulianGoldieSEO "about 15%", @DuskUnzzz; Hermes 1.0 caching already NOTES P5). Kimi K3 "87% cheaper" (@hinterprint1; reseller rate, official price unchanged). CompactSkills (arXiv 2612.07134; abstract not readable this run; held). LEANN 97% storage (@thisdudelikesAI; storage, not tokens). Free Claude Code proxy repo (@AYi_AInotes; engagement post, routes to other providers).
+- Release checks: Claude Code 2.1.347 (14 Dec) already covered; no newer release.
+- No new cheat-sheet rows.
+
 ## Web/X primary (15 Dec 2026, weekday scout AM)
 
 Window 14 Dec 18:20 → 15 Dec 09:15 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
