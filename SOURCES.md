@@ -814,6 +814,16 @@ Window ~20 Nov 09:30 → 18:40 Europe/London. X MCP worked (EN + CN). Summarised
 - Skipped: Antigravity / Google AI Ultra billing audit "49.5M tokens overcharged" (@MirrortekUK relay; one user's local logs, not verified; held). turbo-browser-mcp "93.4% fewer tokens" (@Viho_Huangg; author self-benchmark, 132-star repo; batched browser actions already in NOTES Computer-use). AgentRun "$0.89 → $0.12" (@harisanthosh9; no method in repo post). AHTML "~47% fewer tokens" (@dibbayajyoti; 91-follower author, 20 questions). keepalive plugin renews cache instead of idle compaction (@4amPokerFace; personal plugin, no figures). Gemini 4 Neon "32% cheaper per task than Carbon" relays (Neon cost already NOTES P3). Codex 0.171.0 statusline token/cost fields (already logged). Claude Code: no release after 2.1.329. Held items @bebuu_ai, FrontierHarness v1.1, Jaseci: no new primary source.
 - No new cheat-sheet rows.
 
+## Web/X primary (17 Dec 2026, weekday scout AM)
+
+Window 16 Dec 18:30 → 17 Dec 09:25 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
+
+- Muse Ember 1.1 ([Meta blog](https://research.meta.ai/blog/muse-ember-1-1), 8 Dec 2026, late catch; [pricing page](https://dev.meta.ai/docs/pricing-rate-limits); CN pointer [@chenYijl](https://x.com/chenYijl/status/2133487767552139760), paid pricing from 15 Dec). $0.07 / $0.002 cached / $0.35 per Mtok, no long-context premium. AA chart: 40.8 at $0.077 per task vs Ember 1.0 best point 36.1 at $0.136. **Vendor-reported** (AA data, list pricing). NOTES P3.
+- oh-my-pi v19.7.0 ([release](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0), 15 Dec 2026; pointer [@VoltableCom](https://x.com/VoltableCom/status/2133483949246804306)). `WireTools` pins tool definitions; late tool results are appended, not written into the cached prefix; tools can turn on mid-conversation on GPT-5.4+ without a cache break. **Vendor, no %.** NOTES P5.
+- Claude Code fork vs general-purpose subagent capture ([@TSerbaneci](https://x.com/TSerbaneci/status/2133472380542472449), 16 Dec 2026). 2.1.348, fake API: parent 51,168 chars; general-purpose 34,529 (no user prompt); fork 52,646. **Author-measured**, one setup, characters. NOTES P10, under Fork mode.
+- Skipped: Codex issue [#68137](https://github.com/openai/codex/issues/68137) "51% fewer tokens at 12% used" (open, one user; the reporter says the client cannot show the cause; pointer @plotarmordev). B.AI 12-hour vs 30-minute cache-write maths (@Motivator_Peter; OpenAI 12-hour caching already NOTES P5). Nanolize "45.3%" CN relay (@Ylj158852; still held). HarnessMM "87%" (@atharcore; already NOTES). TRIDENT arXiv 2612.25259 (RAG citation checks; token-efficient selection is a side result). Qwen Code v0.30.3 auto-compact retry (small fix, no token claim). Codex 0.178.0 context PRs (internal, no user-facing claim). Claude Code 2.1.350 and 2.1.351 (bug fixes only).
+- No new cheat-sheet rows.
+
 ## Web/X primary (16 Dec 2026, weekday scout PM)
 
 Window 16 Dec 09:25 → 18:30 Europe/London. X MCP worked (EN + CN). Summarised by hand. Figures checked against the primary pages.
