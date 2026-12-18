@@ -98,7 +98,7 @@ pip install laya-mlx
 
 ## Alternatives landscape (decision backends)
 
-Five **System One** stacks from the HF comparison, plus [Nimble](#nimble) (open recipe; outside that JevBench snapshot), a [local SGLang scoring tutorial](#local-scoring-sglang), and [StartLux-Decision](#startlux-decision) (open models; outside that snapshot). Each product returns a typed decision (`choice` / `score` / `noul`, or Nimble’s flat enum / boolean / ordered score). The tutorial scores single-token labels on a stock open LLM. None of these paths writes prose or code.
+Five **System One** stacks from the HF comparison, plus [Nimble](#nimble) (open recipe; outside that JevBench snapshot), a [local SGLang scoring tutorial](#local-scoring-sglang), [StartLux-Decision](#startlux-decision) (open models; outside that snapshot), and [raven-1](#raven-1) (trajectory evaluation; outside that snapshot). The stacks, Nimble and StartLux-Decision return a typed decision (`choice` / `score` / `noul`, or Nimble’s flat enum / boolean / ordered score). The tutorial scores single-token labels on a stock open LLM. raven-1 answers questions about an agent log and returns evidence spans. None of these paths writes prose or code.
 
 **Source:** [Jev ai vs djev vs Laya vs OpenJev vs SemIf: Which Decision Model Should You Use?](https://huggingface.co/blog/sora-2/jev-ai-vs-djev-vs-laya-vs-openjev-vs-semif-which-d) — Hugging Face, **23 Sep 2026**. Blog account: alchemication-pfpt. The article author (sora-2) posted the repo links in the comments. Those links are the ones used below.
 
@@ -227,6 +227,18 @@ What the composite hides (same snapshot; attribute to the HF blog / JevBench):
 
 **House rule (Pong L / PongPong):** Use StartLux-Decision for self-hosted, Jev-shaped decisions in non-commercial work, or after you get a commercial licence. Measure on your tasks. Keep the Decision Index, DecisionPivot, and RLCD² figures in this subsection. Do not put them in the JevBench table or on the NOTES Savings cheat sheet. They are author eval and timing, **not** a token-%.
 
+<a id="raven-1"></a>
+
+### raven-1
+
+**Source:** [How we built raven-1](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories) — Nick Hollon and Eugene Yurtsev, LangChain, **16 Dec 2026**, late catch. Pointer [@kenz4788](https://x.com/kenz4788/status/2133738334996557878). Outside the JevBench snapshot above.
+
+**What:** A trajectory evaluation model on the System One API. It reads agent logs of up to 5M tokens.
+
+**How:** Two stages. A 70M-parameter projection model scores 128-token chunks against the questions. A pruned Qwen3.6-35B-A3B decision model answers and returns evidence spans. It keeps 32 of 40 layers. It uses 4 active experts on the trajectory and 8 on the questions. The trajectory's KV cache is shared across questions.
+
+**Internal benchmark** (6 internal agents, 23,767 Q/A pairs, median 72K tokens): raven-1 scored 77.3 at $1.14 modeled cost per 1,000 trajectories. Launch pricing is $0.00075 per request plus $0.0025 per million input tokens. 20% of tokens above 200K are billed. Opus 5.5 scored 85.3 at $497 per 1,000 trajectories. LangChain states 90% of Opus 5.5 accuracy at 450× lower cost. Standard Jev 1.14 scored 4.9 points lower at nearly the same cost. Its long-context variant scored higher at higher cost. **Vendor-measured** (evaluation backend; off the cheat sheet; not a session token-%).
+
 ### Choose by constraint
 
 Start with the constraint that is expensive to change later. Then measure.
@@ -243,7 +255,7 @@ Start with the constraint that is expensive to change later. Then measure.
 | DIY local scoring on a stock open LLM via SGLang | [Local scoring with SGLang](#local-scoring-sglang) |
 | Open decision models, 0.8B–27B, one pass or gated short reasoning, `/v1/systemone` shape (non-commercial weights) | [StartLux-Decision](#startlux-decision) |
 
-**House rule (Pong L / PongPong):** Pick by constraint. Measure thresholds on your hard cases. The composite is a dated decision aid (JevBench v1.3.0, September 2026), not a product guarantee, and **not** a session token-%. Leave these scores off the NOTES Savings cheat sheet. Nimble’s 324-example agreement and author latency stay in [Nimble](#nimble) — decision quality and timing, **not** a token-%. The SGLang tutorial’s author latency demo stays in [Local scoring with SGLang](#local-scoring-sglang) — timing, **not** a token-%. StartLux-Decision’s Decision Index, DecisionPivot, and RLCD² figures stay in [StartLux-Decision](#startlux-decision) — author eval, **not** a token-%.
+**House rule (Pong L / PongPong):** Pick by constraint. Measure thresholds on your hard cases. The composite is a dated decision aid (JevBench v1.3.0, September 2026), not a product guarantee, and **not** a session token-%. Leave these scores off the NOTES Savings cheat sheet. Nimble’s 324-example agreement and author latency stay in [Nimble](#nimble) — decision quality and timing, **not** a token-%. The SGLang tutorial’s author latency demo stays in [Local scoring with SGLang](#local-scoring-sglang) — timing, **not** a token-%. StartLux-Decision’s Decision Index, DecisionPivot, and RLCD² figures stay in [StartLux-Decision](#startlux-decision) — author eval, **not** a token-%. raven-1’s score and modeled cost stay in [raven-1](#raven-1) — **Vendor-measured**, not a session token-%.
 
 ## Real-world use cases (agents + products)
 
